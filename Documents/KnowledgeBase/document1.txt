@@ -1,0 +1,9 @@
+C# is an object-oriented programming language.
+
+Object-oriented programming has four main principles:
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+Dependency Injection is a design pattern used to provide dependencies to classes instead of creating them directly.

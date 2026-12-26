@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RagPipeline.Api/RagPipeline.Api.csproj" />
+  <Project Path="RagPipeline.Application/RagPipeline.Application.csproj" />
+  <Project Path="RagPipeline.Infrastructure/RagPipeline.Infrastructure.csproj" />
+</Solution>

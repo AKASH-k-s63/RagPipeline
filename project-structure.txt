@@ -1,0 +1,87 @@
+Folder PATH listing
+Volume serial number is 36CB-2EC2
+C:.
+|   .dockerignore
+|   Dockerfile
+|   New Text Document.txt
+|   project-structure.txt
+|   RagPipeline.slnx
+|   
++---Documents
+|   \---KnowledgeBase
+|           document1.txt
+|           document2.txt
+|           document3.txt
+|           document4.txt
+|           
++---RagPipeline.Api
+|   |   appsettings.Development.json
+|   |   appsettings.json
+|   |   Program.cs
+|   |   RagPipeline.Api.csproj
+|   |   RagPipeline.Api.csproj.user
+|   |   RagPipeline.Api.http
+|   |   
+|   |
+|   |               
+|   +---Controller
+|   |       AiController.cs
+|   |       AiRagController.cs
+|   |       DcoumnetController.cs
+|   |       
+
+|   \---Properties
+|           launchSettings.json
+|           
++---RagPipeline.Application
+|   |  
+|   |   RagPipeline.Application.csproj
+|   |   
+
+|   |               
+|   +---DTO
+|   |       GenerateRequest.cs
+|   |       
+|   +---IService
+|   |       IDcoumentLoader.cs
+|   |       IDocumentEmbeddingService.cs
+|   |       IDocumentIngestionService.cs
+|   |       IDocumentSearchService.cs
+|   |       IEmbeddingService.cs
+|   |       ILLMService.cs
+|   |       IRagService.cs
+|   |       
+|   +---Models
+|   |       Docschunk.cs
+|   |       DocumentSearchRequest.cs
+|   |       DocumentSearchResult.cs
+|   |       EmbeddingResponse.cs
+|   |       IDocumentVectorStore.cs
+|   |       RagResponse.cs
+|   |       
+
+|   \---services
+|           DcoumentService.cs
+|           DocumentEmbeddingService .cs
+|           DocumentIngestionService .cs
+|           RagService .cs
+|           TextChunker.cs
+|           
+\---RagPipeline.Infrastructure
+    |  
+    |   RagPipeline.Infrastructure.csproj
+    |   
+    
+    |                   
+    +---Ollama
+    |   |   OllamaOptions.cs
+    |   |   
+    |   +---Client
+    |   \---OllamaOp
+    |           OllamaClient.cs
+    |           OLlamaEmbeddingService.cs
+    |           
+    \---Qdrant
+            QdrantDocumentSearchService .cs
+            QdrantDocumentVectorStore.cs
+            

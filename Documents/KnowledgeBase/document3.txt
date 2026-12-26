@@ -1,0 +1,13 @@
+Entity Framework Core is an Object Relational Mapper (ORM) for .NET.
+
+DbContext represents a session with the database.
+
+DbSet represents a collection of entities.
+
+Migrations help manage database schema changes.
+
+Change Tracking tracks modifications made to entities.
+
+AsNoTracking improves read-only query performance by disabling change tracking.
+
+LINQ allows developers to query databases using C# expressions.

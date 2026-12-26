@@ -1,0 +1,15 @@
+ASP.NET Core Web API is used to build RESTful services.
+
+Controllers handle incoming HTTP requests.
+
+HTTP methods include:
+GET - Retrieve data
+POST - Create data
+PUT - Update data
+DELETE - Delete data
+
+Middleware is software that handles HTTP requests and responses in the request pipeline.
+
+Dependency Injection manages service dependencies.
+
+DTOs (Data Transfer Objects) are used to transfer data between application layers.
