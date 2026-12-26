@@ -26,25 +26,89 @@ Containerization	Docker
 API exploration	Scalar / OpenAPI
 Solution layout
 The solution contains these projects:
-RagPipeline/
-├── RagPipeline.slnx
-├── RagPipeline.Api/
-│   └── Controllers/
-│       └── AiController.cs
-├── RagPipeline.Application/
-│   ├── Interfaces/
-│   ├── IService/
-│   ├── Models/
-│   └── Services/
-├── RagPipeline.Infrastructure/
-│   ├── Ollama/
-│   └── Qdrant/
-└── Documents/
-    └── KnowledgeBase/
-        ├── document1.txt
-        ├── document2.txt
-        ├── document3.txt
-        └── document4.txt
+|   .dockerignore
+|   Dockerfile
+|   New Text Document.txt
+|   project-structure.txt
+|   RagPipeline.slnx
+|   
++---Documents
+|   \---KnowledgeBase
+|           document1.txt
+|           document2.txt
+|           document3.txt
+|           document4.txt
+|           
++---RagPipeline.Api
+|   |   appsettings.Development.json
+|   |   appsettings.json
+|   |   Program.cs
+|   |   RagPipeline.Api.csproj
+|   |   RagPipeline.Api.csproj.user
+|   |   RagPipeline.Api.http
+|   |   
+|   |
+|   |               
+|   +---Controller
+|   |       AiController.cs
+|   |       AiRagController.cs
+|   |       DcoumnetController.cs
+|   |       
+
+|   \---Properties
+|           launchSettings.json
+|           
++---RagPipeline.Application
+|   |  
+|   |   RagPipeline.Application.csproj
+|   |   
+
+|   |               
+|   +---DTO
+|   |       GenerateRequest.cs
+|   |       
+|   +---IService
+|   |       IDcoumentLoader.cs
+|   |       IDocumentEmbeddingService.cs
+|   |       IDocumentIngestionService.cs
+|   |       IDocumentSearchService.cs
+|   |       IEmbeddingService.cs
+|   |       ILLMService.cs
+|   |       IRagService.cs
+|   |       
+|   +---Models
+|   |       Docschunk.cs
+|   |       DocumentSearchRequest.cs
+|   |       DocumentSearchResult.cs
+|   |       EmbeddingResponse.cs
+|   |       IDocumentVectorStore.cs
+|   |       RagResponse.cs
+|   |       
+|   \---services
+|           DcoumentService.cs
+|           DocumentEmbeddingService .cs
+|           DocumentIngestionService .cs
+|           RagService .cs
+|           TextChunker.cs
+|           
+\---RagPipeline.Infrastructure
+    |  
+    |   RagPipeline.Infrastructure.csproj
+    |   
+    |                   
+    +---Ollama
+    |   |   OllamaOptions.cs
+    |   |   
+    |   +---Client
+    |   \---OllamaOp
+    |           OllamaClient.cs
+    |           OLlamaEmbeddingService.cs
+    |           
+    \---Qdrant
+            QdrantDocumentSearchService .cs
+            QdrantDocumentVectorStore.cs
+            
+
 This is a high-level layout based on the components implemented so far; additional files and folders may exist.
 RAG workflow
 1. Document ingestion
